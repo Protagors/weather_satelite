@@ -1,0 +1,5 @@
+streamlit>=1.48
+plotly
+pandas
+requests
+Pillow
